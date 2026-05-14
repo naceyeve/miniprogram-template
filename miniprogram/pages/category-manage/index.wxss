@@ -1,0 +1,20 @@
+page {
+  background: #ffffff;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 40rpx;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+.placeholder {
+  font-size: 30rpx;
+  color: rgba(0, 0, 0, 0.55);
+}

@@ -1,0 +1,68 @@
+page {
+  background: #f6f6f6;
+}
+
+.page {
+  min-height: 100vh;
+  background: #f6f6f6;
+  padding: 34rpx 26rpx;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial,
+    sans-serif;
+}
+
+.card {
+  width: 100%;
+  border-radius: 30rpx;
+  background: #ffffff;
+  padding: 10rpx 0;
+  box-sizing: border-box;
+  box-shadow: 0 12rpx 26rpx rgba(0, 0, 0, 0.06);
+}
+
+.row {
+  padding: 30rpx 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.row_version {
+  padding-top: 34rpx;
+  padding-bottom: 34rpx;
+}
+
+.row_left {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+
+.row_title {
+  font-size: 36rpx;
+  color: rgba(0, 0, 0, 0.85);
+  font-weight: 600;
+}
+
+.row_sub {
+  font-size: 26rpx;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.row_link {
+  background: transparent;
+}
+
+.divider {
+  height: 1rpx;
+  margin: 0 28rpx;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.row_arrow {
+  font-size: 40rpx;
+  color: rgba(0, 0, 0, 0.32);
+  margin-left: 18rpx;
+  line-height: 1;
+}
+

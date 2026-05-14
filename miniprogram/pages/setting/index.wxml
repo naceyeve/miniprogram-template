@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="card">
+    <view class="row row_version">
+      <view class="row_left">
+        <view class="row_title">版本号</view>
+        <view class="row_sub">{{version}}</view>
+      </view>
+    </view>
+
+    <view class="divider"></view>
+
+    <block wx:if="{{showAboutRow}}">
+      <view class="row row_link" bindtap="onTapAbout">
+        <view class="row_title">关于</view>
+        <view class="row_arrow">›</view>
+      </view>
+
+      <view class="divider"></view>
+    </block>
+
+    <view class="row row_link" bindtap="onTapPrivacy">
+      <view class="row_title">隐私</view>
+      <view class="row_arrow">›</view>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="row row_link" bindtap="onTapFeedback">
+      <view class="row_title">帮助与反馈</view>
+      <view class="row_arrow">›</view>
+    </view>
+  </view>
+</view>

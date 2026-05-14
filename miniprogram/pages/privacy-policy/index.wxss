@@ -1,0 +1,25 @@
+.page {
+  min-height: 100vh;
+  background: #f6f6f6;
+}
+
+.content {
+  height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 28rpx 24rpx;
+  box-shadow: 0 10rpx 30rpx rgba(0, 0, 0, 0.04);
+}
+
+.md {
+  display: block;
+  font-size: 26rpx;
+  line-height: 1.7;
+  color: rgba(0, 0, 0, 0.78);
+  white-space: pre-wrap;
+}

@@ -1,0 +1,39 @@
+<!-- 模板首页：占位 -->
+<view class="page">
+  <view
+    class="drawer"
+    style="width: {{drawerWidth}}px; transform: translateX({{drawerOffset - drawerWidth}}px); transition: {{dragging ? 'none' : 'transform 180ms ease'}};"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+    bindtouchcancel="onTouchEnd"
+  >
+    <view class="drawer_body">
+      <text class="drawer_placeholder">侧边栏占位</text>
+    </view>
+    <view class="drawer_footer" bindtap="onTapDrawerSetting">设置</view>
+  </view>
+
+  <view
+    class="main"
+    style="transform: translateX({{drawerOffset}}px); transition: {{dragging ? 'none' : 'transform 180ms ease'}};"
+    bindtouchstart="onTouchStart"
+    bindtouchmove="onTouchMove"
+    bindtouchend="onTouchEnd"
+    bindtouchcancel="onTouchEnd"
+  >
+    <view class="topbar">
+      <view class="icon_btn" bindtap="onToggleDrawer" aria-label="菜单">
+        <text class="icon_text">≡</text>
+      </view>
+      <view class="topbar_spacer"></view>
+      <view class="icon_btn" bindtap="onTapCategory" aria-label="类别">
+        <image class="icon_img" src="../../images/icons/setting.svg" mode="aspectFit" />
+      </view>
+    </view>
+
+    <view class="main_body">
+      <text class="main_placeholder">首页占位</text>
+    </view>
+  </view>
+</view>

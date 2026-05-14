@@ -1,0 +1,7 @@
+<view class="page">
+  <scroll-view class="content" scroll-y="true" enhanced="true" show-scrollbar="false">
+    <view class="card">
+      <text class="md" selectable="true">{{text}}</text>
+    </view>
+  </scroll-view>
+</view>

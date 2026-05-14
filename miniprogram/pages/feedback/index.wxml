@@ -1,0 +1,48 @@
+<view class="page">
+  <view class="card">
+    <textarea
+      class="textarea"
+      placeholder="请详细描述问题"
+      placeholder-class="textarea_ph"
+      maxlength="2000"
+      value="{{content}}"
+      bindinput="onContentInput"
+      show-confirm-bar="{{false}}"
+      auto-height
+    />
+
+    <view class="upload_block">
+      <view class="thumb_row">
+        <block wx:for="{{images}}" wx:key="id">
+          <view class="thumb_wrap">
+            <image class="thumb" src="{{item.path}}" mode="aspectFill" />
+            <view class="thumb_del" catchtap="onRemoveImage" data-id="{{item.id}}">×</view>
+          </view>
+        </block>
+        <view
+          wx:if="{{images.length < maxCount}}"
+          class="upload_slot"
+          bindtap="onChooseImage"
+        >
+          <view class="upload_icon">
+            <view class="upload_mountain"></view>
+            <view class="upload_sun"></view>
+          </view>
+        </view>
+      </view>
+      <view class="upload_hint">JPG、PNG、BMP格式，5MB以内，建议WLAN下上传</view>
+    </view>
+  </view>
+
+  <view class="footer_spacer"></view>
+  <view class="footer">
+    <button
+      class="submit_btn"
+      bindtap="onSubmit"
+      loading="{{submitting}}"
+      disabled="{{submitting}}"
+    >
+      提交
+    </button>
+  </view>
+</view>
